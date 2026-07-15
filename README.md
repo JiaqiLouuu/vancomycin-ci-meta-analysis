@@ -28,3 +28,20 @@ Usage
 Open vancomycin-ci-meta-analysis.Rproj in RStudio
 Run R/main_analysis.R
 All outputs (figures, tables, report) will be saved to output/ folder
+
+Usage
+Open vancomycin-ci-meta-analysis.Rproj in RStudio
+Run R/main_analysis.R
+All outputs (figures, tables, report) will be saved to output/ folder
+Outputs
+表格
+File	Description
+Figure_*_forest.pdf	Forest plots for 6 outcomes
+Figure_*_funnel.pdf	Funnel plots
+Figure_*_sensitivity.pdf	Leave-one-out sensitivity analyses
+Figure_ROB_*.pdf	Risk of bias assessments
+Table_*_studies.csv	Individual study effect estimates
+Table_Summary_results.csv	Pooled results summary
+Meta_analysis_report.txt	Full analysis report
+Contact
+Corresponding author: Tao Tao (taotao2017@vip.163.com)
